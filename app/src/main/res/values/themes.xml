@@ -1,0 +1,11 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.BISINDO_KB" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">#3F51B5</item>
+        <item name="colorSecondary">#5C6BC0</item>
+        <item name="android:statusBarColor">#3F51B5</item>
+        <item name="android:navigationBarColor">#000000</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <style name="Theme.BISINDO_KB" parent="Base.Theme.BISINDO_KB" />
+</resources>
