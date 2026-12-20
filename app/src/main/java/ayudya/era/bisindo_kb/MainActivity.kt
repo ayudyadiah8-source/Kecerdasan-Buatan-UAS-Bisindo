@@ -18,5 +18,9 @@ class MainActivity : AppCompatActivity() {
         findViewById<Button>(R.id.btnLatihan).setOnClickListener {
             startActivity(Intent(this, PracticeActivity::class.java))
         }
+
+        findViewById<Button>(R.id.btnTutor).setOnClickListener {
+            startActivity(Intent(this, TutorActivity::class.java))
+        }
     }
 }
